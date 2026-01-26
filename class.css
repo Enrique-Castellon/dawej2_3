@@ -1,12 +1,9 @@
-ul{
-    list-style-type:armenian ;
+h1{
+    color:red;
 }
 body{
     padding-left: 100px;
 }
-.completado{
-    background-color: green;
-}
-#tare{
-    display: flex;
+p{
+    color: purple;
 }
