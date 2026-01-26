@@ -1,0 +1,12 @@
+ul{
+    list-style-type:armenian ;
+}
+body{
+    padding-left: 100px;
+}
+.completado{
+    background-color: green;
+}
+#tare{
+    display: flex;
+}
